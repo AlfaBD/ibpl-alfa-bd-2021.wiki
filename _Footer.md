@@ -5,6 +5,6 @@ Sprint 01
 * Ser pequena;
 * Ser estimável;
 * Ser testável;
-* Ter dependências mapeadas
-* Estar ordenada
-* Aceita pelo PO
+* Ter dependências mapeadas;
+* Estar ordenada; e
+* Aceita pelo PO.
